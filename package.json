@@ -1,0 +1,27 @@
+{
+  "name": "node03",
+  "version": "1.0.0",
+  "description": "Build a Node.js program that starts with `npm start` and greets a person by name.",
+  "homepage": "https://github.com/ndchab/node03#readme",
+  "bugs": {
+    "url": "https://github.com/ndchab/node03/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ndchab/node03.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --env-file-if-exists=.env index.js"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
